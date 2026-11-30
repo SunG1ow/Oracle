@@ -1,0 +1,2 @@
+SELECT SUBSTRB('ABCDEFG', 1, 4), SUBSTRB('가나다라마바사', 1, 4)
+FROM DUAL;

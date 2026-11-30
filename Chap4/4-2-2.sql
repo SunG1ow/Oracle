@@ -1,0 +1,2 @@
+SELECT LOWER('NEVER SAY GOODBYE'), UPPER('never say goodbye')
+FROM DUAL;

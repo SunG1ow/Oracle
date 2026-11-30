@@ -1,0 +1,3 @@
+SELECT LENGTH('대한민국'),
+    LENGTHB('대한민국')
+FROM DUAL;
